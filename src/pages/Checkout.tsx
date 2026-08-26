@@ -1,4 +1,5 @@
-import React, { FormEvent, useState } from "react";
+import React, { useState } from "react";
+import type { FormEvent } from "react";
 import type { CartItem, OrderCustomer } from "../types";
 
 interface CheckoutProps {
